@@ -1,0 +1,9 @@
+/* Paleta da Suzana: azul-petróleo e laranja da marca dela */
+:root {
+  --brand: #1d6f7a; --brand-strong: #155962; --brand-deep: #0f434a; --gold: #fbd9b0; --accent: #e9862a; --wine: #0a2d32; --wine-deep: #061f23;
+  --bg-1: #f9fbfb; --bg-2: #eef5f5; --bg-3: #dcebec; --bg-4: #155962; --bg-5: #124f57; --bg-6: #0f434a; --bg-7: #0a3035;
+  --text: #1a2628; --text-muted: #4a5b5e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #d6e8ea; --line: #dfeaeb;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
